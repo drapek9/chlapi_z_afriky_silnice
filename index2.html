@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dopravní portál Královéhradeckého kraje</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="loading-bar"></div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            ამკხიოცნგბრწნმკქხოცპ4ნგი24მხო3პ,მგპჰიმ234ნგქმოც 24ჰიოგი
+        </div>
+        <div class="header-controls">
+            <div class="sort-section">
+                <div class="sort-buttons">
+                    <button class="sort-btn" data-sort="priority">
+                        Priorita
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-container">
+        <!-- DATA PANEL -->
+        <section class="data-panel">
+            <div class="panel-header">
+                <h2 class="panel-title">
+                    Aktuální stav silnic
+                </h2>
+            </div>
+            <div class="data-container" id="roadDataContainer">
+                <!-- Road items will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <!-- MAP CONTAINER -->
+        <section class="map-container">
+            <div id="map"></div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-header">
+                    <h3 class="footer-title">
+                        <span>📞</span>
+                        Kontaktní informace
+                    </h3>
+                    <span class="expand-hint">Najetím myší zobrazíte více informací</span>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <span class="contact-label">Telefon</span>
+                        <span class="contact-value">+420 123 456 789</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">E-mail</span>
+                        <span class="contact-value">doprava@kralovehradeckykraj.cz</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Adresa</span>
+                        <span class="contact-value">Pivovarské nám. 1245, 500 03 Hradec Králové</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Provozní doba</span>
+                        <span class="contact-value">Po-Pá: 7:00 - 18:00</span>
+                    </div>
+                </div>
+                
+                <div class="lorem-content">
+                    <p>Královéhradecký kraj neustále monitoruje a vylepšuje stav silniční infrastruktury. Naše dopravní centrum zpracovává data v reálném čase a poskytuje aktuální informace o dopravní situaci. V případě jakýchkoliv dotazů nebo problémů nás neváhejte kontaktovat.</p>
+                    
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    
+                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script2.js"></script>
+</body>
+</html>
